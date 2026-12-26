@@ -8,4 +8,4 @@ I work at the [Growth Lab](https://growthlab.hks.harvard.edu/) at Harvard Kenned
 - Firm-level microdata such as business registries, censuses and administrative records
 - Digital economy and AI
 
-**Find me:** [LinkedIn]([https://www.linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/santiago-segovia-baquero-a46159222/))
+**Find me:** [LinkedIn](https://www.linkedin.com/in/santiago-segovia-baquero-a46159222/)
